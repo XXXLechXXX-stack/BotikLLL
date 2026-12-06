@@ -295,15 +295,6 @@ function buildParticlesFromImage(src) {
       }
     }
   };
-
-  img.onerror = () => {
-    STATE.particles = [];
-    ctx.clearRect(0, 0, CONFIG.canvasW, CONFIG.canvasH);
-    ctx.fillStyle = '#7ce8ff';
-    ctx.font = 'bold 24px monospace';
-    ctx.textAlign = 'center';
-    ctx.fillText('ПОЛОЖИ PHOTO1.JPG И PHOTO2.JPG В ПАПКУ', CONFIG.canvasW / 2, CONFIG.canvasH / 2);
-  };
 }
 
 function updateAndDrawParticles() {
