@@ -436,5 +436,19 @@ function init() {
 
 document.addEventListener('DOMContentLoaded', init);
 </script>
+<script type="module">
+	import { DiscordSDK } from "https://esm.sh/@discord/embedded-app-sdk";
+
+  const discordSdk = new DiscordSDK('1579136840158306336');
+
+  async function setupDiscord() {
+    await discordSdk.ready();
+    console.log('КПК Лёхи успешно запущен в Discord!');
+  }
+
+  if (window.location.search.includes('frame_id')) {
+    setupDiscord();
+  }
+</script>	
 </body>
 </html>
